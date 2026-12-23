@@ -1298,3 +1298,8 @@ html{scroll-snap-type:y proximity!important;scroll-padding-top:0}
 
 /* 연락처 버튼을 뺀 뒤 메뉴를 가운데로 */
 .top{justify-content:center!important}.top .top-l{display:none}
+
+/* 소개 카드: 다음 프로젝트 글자 로고 */
+.pjs li.z u.wm.lg-z{background:#2B2450!important;border:0!important;color:#E4DEFF;font-size:36px;font-weight:800;letter-spacing:-.065em;line-height:1;gap:7px;padding-bottom:4px;box-sizing:border-box}
+.lg-z svg{width:30px;height:18px;margin-top:9px;fill:none;stroke:#A896F5;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.pjs li.z u.wm.lg-z{font-size:20px;gap:4px;padding-bottom:2px}.lg-z svg{width:17px;height:10px;margin-top:5px}}
