@@ -288,7 +288,7 @@ body{background:#FBFBFD!important}
 .k-nums{overflow:hidden}
 #c3{overflow:visible!important}#c3::before{top:58%}
 
-/* ===== 꾸안꾸: 힘 빼기 ===== */
+/* ===== 장식 줄이기 ===== */
 .bignum{display:none!important}
 #c1.k-open,#c2.k-open{background:#FBFBFD!important}
 .kv::before{opacity:.18!important}
@@ -337,7 +337,7 @@ body{background:#FBFBFD!important}
 #c1c .mood::after,#c2c .mood::after{display:none}
 
 /* ===== 구역마다 다른 배치 ===== */
-/* 공통: 카드 대신 위 선 + 글 (꾸안꾸) */
+/* 공통: 카드 대신 위 선 + 글 */
 .k-flow li{background:none!important;border:0!important;border-top:1px solid #DADCE2!important;border-radius:0!important;padding:18px 4px 0!important}
 .k-flow li:last-child{border-top:2px solid var(--acc)!important}
 .k-flow .tg,.k-flow li:last-child .tg{background:var(--soft)}
