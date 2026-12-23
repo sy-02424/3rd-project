@@ -1300,6 +1300,11 @@ html{scroll-snap-type:y proximity!important;scroll-padding-top:0}
 .top{justify-content:center!important}.top .top-l{display:none}
 
 /* 소개 카드: 다음 프로젝트 글자 로고 */
-.pjs li.z u.wm.lg-z{background:#2B2450!important;border:0!important;color:#E4DEFF;font-size:36px;font-weight:800;letter-spacing:-.065em;line-height:1;gap:7px;padding-bottom:4px;box-sizing:border-box}
-.lg-z svg{width:30px;height:18px;margin-top:9px;fill:none;stroke:#A896F5;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:900px){.pjs li.z u.wm.lg-z{font-size:20px;gap:4px;padding-bottom:2px}.lg-z svg{width:17px;height:10px;margin-top:5px}}
+.pjs li.z u.wm.lg-z{background:#E6E7EB!important;border:0!important;color:#1D1F24;letter-spacing:0;padding-bottom:6px;box-sizing:border-box}
+.pjs .lg-z .nx1{display:inline;margin:0;font:italic 400 50px/1 'Instrument Serif',serif;letter-spacing:-.03em}
+.pjs .lg-z .nx2{display:inline;margin:0 0 0 1px;font:500 41px/1 'Host Grotesk',sans-serif;letter-spacing:-.06em}
+@media(max-width:900px){.pjs li.z u.wm.lg-z{padding-bottom:3px}.pjs .lg-z .nx1{font-size:28px}.pjs .lg-z .nx2{font-size:23px}}
+
+/* 다음 프로젝트 색: 진회색 */
+.pg.z,.pjs li.z{--acc:#5B6070}
+.pjs .z em{color:#5B6070!important}
